@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.saadoun_store"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 35
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -22,7 +22,7 @@ android {
     defaultConfig {
         applicationId = "com.example.saadoun_store"
         minSdk = 23 // الإشعارات تحتاج إصدار 23 على الأقل
-        targetSdk = flutter.targetSdkVersion
+        targetSdk = 35
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
